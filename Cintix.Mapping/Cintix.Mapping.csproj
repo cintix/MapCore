@@ -4,7 +4,13 @@
         <TargetFramework>net8.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
-        <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+        <!-- NuGet -->
+        <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+        <PackageId>Cintix.Mapping</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>Michael Martinsen</Authors>
+        <Company>Cintix Studio</Company>
+        <Description>Lightweight runtime object mapper as an alternative to AutoMapper</Description>
     </PropertyGroup>
 
 </Project>
