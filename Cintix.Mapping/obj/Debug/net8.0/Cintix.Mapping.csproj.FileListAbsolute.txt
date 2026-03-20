@@ -1,0 +1,9 @@
+/mnt/data/projects/MapCore/Cintix.Mapping/bin/Debug/net8.0/Cintix.Mapping.dll
+/mnt/data/projects/MapCore/Cintix.Mapping/bin/Debug/net8.0/Cintix.Mapping.pdb
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfoInputs.cache
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfo.cs
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.csproj.CoreCompileInputs.cache
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.dll
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/refint/Cintix.Mapping.dll
+/mnt/data/projects/MapCore/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.pdb

@@ -1,0 +1,14 @@
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/xunit.runner.visualstudio.testadapter.dll
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/Cintix.Mapping.Tests.dll
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/Cintix.Mapping.Tests.pdb
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.csproj.AssemblyReference.cache
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfoInputs.cache
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfo.cs
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.csproj.CoreCompileInputs.cache
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.dll
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/refint/Cintix.Mapping.Tests.dll
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.pdb
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/.msCoverageSourceRootsMapping_Cintix.Mapping.Tests
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/xunit.runner.reporters.netcoreapp10.dll
+/mnt/data/projects/MapCore/Cintix.Mapping.Tests/bin/Debug/net8.0/xunit.runner.utility.netcoreapp10.dll
