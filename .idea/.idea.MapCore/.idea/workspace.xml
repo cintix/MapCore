@@ -5,11 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="d095abef-5c03-45cf-bc53-df9411008859" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/Cintix.Mapping.Tests/bin/Debug/net8.0/.msCoverageSourceRootsMapping_Cintix.Mapping.Tests" beforeDir="false" afterPath="$PROJECT_DIR$/Cintix.Mapping.Tests/bin/Debug/net8.0/.msCoverageSourceRootsMapping_Cintix.Mapping.Tests" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Cintix.Mapping.Tests/obj/Debug/net8.0/Cintix.Mapping.Tests.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/Cintix.Mapping/obj/Debug/net8.0/Cintix.Mapping.AssemblyInfoInputs.cache" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.MapCore/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MapCore/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -92,7 +89,7 @@
       <option name="presentableId" value="Default" />
       <updated>1774007297620</updated>
       <workItem from="1774007299439" duration="1657000" />
-      <workItem from="1774009650982" duration="1650000" />
+      <workItem from="1774009650982" duration="1729000" />
     </task>
     <servers />
   </component>
